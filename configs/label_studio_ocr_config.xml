@@ -1,0 +1,13 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomBy="1.5" rotateControl="true"/>
+
+  <RectangleLabels name="label" toName="image">
+    <Label value="Headline" background="#FF4D4F" hotkey="1"/>
+    <Label value="Subtitle" background="#FFA940" hotkey="2"/>
+    <Label value="BodyText" background="#1890FF" hotkey="3"/>
+    <Label value="Caption" background="#52C41A" hotkey="4"/>
+    <Label value="Image" background="#722ED1" hotkey="5"/>
+  </RectangleLabels>
+
+  <TextArea name="ocr" toName="image" editable="true" perRegion="true" rows="5" displayMode="region-list"/>
+</View>

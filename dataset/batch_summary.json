@@ -1,0 +1,95 @@
+{
+  "total_batches": 10,
+  "total_pages": 100,
+  "total_boxes": 5750,
+  "total_transcribed": 5707,
+  "label_counts": {
+    "BodyText": 3974,
+    "Image": 84,
+    "Headline": 896,
+    "Subtitle": 735,
+    "Caption": 61
+  },
+  "batches": [
+    {
+      "file": "1.json",
+      "size_mb": 15.27,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 529,
+      "transcribed": 524
+    },
+    {
+      "file": "2.json",
+      "size_mb": 16.64,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 689,
+      "transcribed": 688
+    },
+    {
+      "file": "3.json",
+      "size_mb": 15.84,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 684,
+      "transcribed": 676
+    },
+    {
+      "file": "4.json",
+      "size_mb": 17.22,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 687,
+      "transcribed": 686
+    },
+    {
+      "file": "5.json",
+      "size_mb": 16.63,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 566,
+      "transcribed": 565
+    },
+    {
+      "file": "6.json",
+      "size_mb": 17.05,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 521,
+      "transcribed": 519
+    },
+    {
+      "file": "7.json",
+      "size_mb": 16.74,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 614,
+      "transcribed": 613
+    },
+    {
+      "file": "8.json",
+      "size_mb": 16.37,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 387,
+      "transcribed": 378
+    },
+    {
+      "file": "9.json",
+      "size_mb": 16.99,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 534,
+      "transcribed": 532
+    },
+    {
+      "file": "10.json",
+      "size_mb": 15.98,
+      "pages": 10,
+      "embedded_images": 10,
+      "boxes": 539,
+      "transcribed": 526
+    }
+  ]
+}

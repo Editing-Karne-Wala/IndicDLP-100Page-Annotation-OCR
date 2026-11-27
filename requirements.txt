@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision>=0.16
+ultralytics>=8.4
+easyocr>=1.7
+google-genai>=1.0
+pillow>=10
+numpy
+opencv-python
+matplotlib
+seaborn
+nbconvert
+ipykernel
