@@ -2,7 +2,7 @@
 
 Project: IndicDLP (Jugantar 1946 Broadsheet Archive)  
 Institution: IDEAS-TIH, ISI Kolkata / DST  
-Supervision: Dr. Sujoy Kumar Biswas, Dr. Ritam Ghosh, Prof. Dipti Prasad Mukherjee  
+Supervision: Dr. Sujoy Kumar Biswas, Mr. Ritam Ghosh  
 XML Template: `configs/label_studio_ocr_config.xml`  
 Notebook: `notebooks/annotation_ocr_overview.ipynb`
 
@@ -10,7 +10,7 @@ Notebook: `notebooks/annotation_ocr_overview.ipynb`
 
 ## 1. Dataset Source (`dataset/interns.xlsx`) & Batch Scope
 
-The 100 broadsheet scans annotated here come from **`batch_01.zip`** of the 1946 *Jugantar* newspaper archive distributed via the intern Google Sheets link forwarded on Discord by Dr. Ritam Ghosh. A downloadable copy of that sheet is bundled directly in this repository at **[dataset/interns.xlsx](dataset/interns.xlsx)**.
+The 100 broadsheet scans annotated here come from **`batch_01.zip`** of the 1946 *Jugantar* newspaper archive distributed via the intern Google Sheets link forwarded on Discord by Mr. Ritam Ghosh. A downloadable copy of that sheet is bundled directly in this repository at **[dataset/interns.xlsx](dataset/interns.xlsx)**.
 
 All 8 archive batches recorded in **[dataset/interns.xlsx](dataset/interns.xlsx)**:
 
